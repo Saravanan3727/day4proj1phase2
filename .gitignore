@@ -1,0 +1,22 @@
+# Maven
+target/
+.m2/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.DS_Store
+
+# Build artifacts
+*.class
+*.jar
+*.war
+
+# Log files
+error.log
+
+# Test input
+testinput.txt
